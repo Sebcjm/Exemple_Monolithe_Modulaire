@@ -1,0 +1,12 @@
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\bin\Debug\net10.0\ECommerce.Identity.deps.json
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\bin\Debug\net10.0\ECommerce.Identity.dll
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\bin\Debug\net10.0\ECommerce.Identity.pdb
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.AssemblyInfoInputs.cache
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.AssemblyInfo.cs
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.csproj.CoreCompileInputs.cache
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.sourcelink.json
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.dll
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\refint\ECommerce.Identity.dll
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.pdb
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ref\ECommerce.Identity.dll
