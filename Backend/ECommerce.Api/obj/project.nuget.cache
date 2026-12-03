@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GmPjOTmdPBk=",
+  "dgSpecHash": "jIde1ZSzPCo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\API\\ECommerce.Api\\ECommerce.Api.csproj",
+  "projectFilePath": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\Backend\\ECommerce.Api\\ECommerce.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sguel\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
     "C:\\Users\\sguel\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"

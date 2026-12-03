@@ -36,6 +36,16 @@
             "related": ".pdb;.xml"
           }
         }
+      },
+      "ECommerce.Identity/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/ECommerce.Identity.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ECommerce.Identity.dll": {}
+        }
       }
     }
   },
@@ -75,10 +85,16 @@
         "microsoft.openapi.2.12.2.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
+    },
+    "ECommerce.Identity/1.0.0": {
+      "type": "project",
+      "path": "../Modules/Identity/ECommerce.Identity.csproj",
+      "msbuildProject": "../Modules/Identity/ECommerce.Identity.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "ECommerce.Identity >= 1.0.0",
       "Microsoft.AspNetCore.OpenApi >= 10.0.14"
     ]
   },
@@ -89,11 +105,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\API\\ECommerce.Api\\ECommerce.Api.csproj",
+      "projectUniqueName": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\Backend\\ECommerce.Api\\ECommerce.Api.csproj",
       "projectName": "ECommerce.Api",
-      "projectPath": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\API\\ECommerce.Api\\ECommerce.Api.csproj",
+      "projectPath": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\Backend\\ECommerce.Api\\ECommerce.Api.csproj",
       "packagesPath": "C:\\Users\\sguel\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\API\\ECommerce.Api\\obj\\",
+      "outputPath": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\Backend\\ECommerce.Api\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -114,7 +130,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\Backend\\Modules\\Identity\\ECommerce.Identity.csproj": {
+              "projectPath": "C:\\Users\\sguel\\OneDrive\\Bureau\\B3 SDV\\Projet d'étude\\Entrainement\\exemple_monolithe_modulaire_a_fournir\\Exemple_Monolithe_Modulaire\\Backend\\Modules\\Identity\\ECommerce.Identity.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
