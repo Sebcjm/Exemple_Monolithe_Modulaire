@@ -1,0 +1,1 @@
+public record AccountResponse(int Id, string Email, string Societe);
