@@ -16,7 +16,20 @@ builder.Services.AddOpenApi();
 
 builder.Services.AddScoped<IAccountService, AccountService>();
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AngularLocal", policy =>
+        policy.WithOrigins("http://localhost:4200")
+              .AllowAnyHeader()
+              .AllowAnyMethod());
+});
+
 var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseCors("AngularLocal");
+}
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

@@ -109,7 +109,7 @@ dotnet tool install --global dotnet-ef --version 10.0.0
 
 depuis Backend pour garder la chaine de connexion dans les secrets de developpement : 
 dotnet user-secrets init --project .\ECommerce.Api\ECommerce.Api.csproj
-dotnet user-secrets set "ConnectionStrings:Identity" "Host=127.0.0.1;Port=5432;Database=ecommerce;Username=ecommerce;Password=test-local-uniquement" --project .\ECommerce.Api\ECommerce.Api.csproj
+dotnet user-secrets set "ConnectionStrings:Identity" "Host=127.0.0.1;Port=5433;Database=ecommerce;Username=ecommerce;Password=test-local-uniquement" --project .\ECommerce.Api\ECommerce.Api.csproj
 
 Créer table avec migration, depuis backend : 
 - générer une migration, depuis backend lancer : 
@@ -120,3 +120,26 @@ dotnet ef database update --project .\Modules\Identity\ECommerce.Identity.csproj
 ### Création des entités et règles métier
 
 
+
+
+# Résumé du fonctionnement
+
+## Organisation générale : 
+Formulaire Angular
+       ↓
+Service Angular : envoi de la requête HTTP
+       ↓
+Contrôleur API : réception de la requête
+       ↓
+Service Identity : création du compte
+       ↓
+EF Core et PostgreSQL : enregistrement
+
+## Base de données avec Docker
+
+PostgreSQL fonctionne avec conteneur ecommerce-postgres-5433
+5433 : port utilisé par l'ordi
+5432 : port utilisé par PostreSQL
+
+vérifier que le docker fonctionne : docker ps
+pour le lancer : docker start ecommerce-postgres-5433

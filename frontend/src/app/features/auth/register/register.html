@@ -1,14 +1,16 @@
 <h1>Créer un compte</h1>
 
-<form id="register-form">
+<form [formGroup]="form" (ngSubmit)="inscrire()">
   <label for="email">Email</label>
-  <input id="email" name="email" type="email" required>
+  <input id="email" name="email" type="email" formControlName="email" required>
 
   <label for="motDePasse">Mot de passe</label>
-  <input id="motDePasse" name="motDePasse" type="password" required>
+  <input id="motDePasse" name="motDePasse" type="password" formControlName="motDePasse" required>
 
   <label for="societe">Société</label>
-  <input id="societe" name="societe" type="text" required>
+  <input id="societe" name="societe" type="text" formControlName="societe" required>
 
-  <button type="submit">Créer mon compte</button>
+  <button type="submit" [disabled]="form.invalid || envoiEnCours">Créer mon compte</button>
 </form>
+
+<p>{{ message }}</p>
