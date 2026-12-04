@@ -10,3 +10,4 @@ C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monol
 C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\refint\ECommerce.Identity.dll
 C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.pdb
 C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ref\ECommerce.Identity.dll
+C:\Users\sguel\OneDrive\Bureau\B3 SDV\Projet d'étude\Entrainement\exemple_monolithe_modulaire_a_fournir\Exemple_Monolithe_Modulaire\Backend\Modules\Identity\obj\Debug\net10.0\ECommerce.Identity.csproj.AssemblyReference.cache

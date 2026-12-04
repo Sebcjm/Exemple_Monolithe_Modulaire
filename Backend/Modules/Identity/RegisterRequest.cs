@@ -1,0 +1,1 @@
+public record RegisterRequest(string Email, string MotDePasse, string Societe);

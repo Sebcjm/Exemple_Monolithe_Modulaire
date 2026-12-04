@@ -16,7 +16,7 @@ Orders : pour les commandes
 
 3. MCD / MLD
 Concevoir les données et leurs relations.
-Compte (id, nom, prenom, date de naissance, email, société)
+- Compte (id, nom, prenom, date de naissance, email, société)
 
 4. Contrat API
 Prévoir les routes, sans encore les coder.
@@ -61,6 +61,13 @@ Consommer les routes API.
 ## Cahier des charges
 
 Faire un cahier des charges simple, je ne prévois pas de faire tt le projet, juste une version simplifiée avec une API pour donner la méthodologie
+Cela concernera uniquement la création de compte et la connexion pour ce test.
+
+### Monolithe Modulaire
+
+Un monolithe modulaire : 1 seule application backend organisée en plsrs modules métiers.
+Pour ce test : 1 seul module métier, c'est juste pour préparer les étapes de la création d'un monolithe modulaire.
+- Module métier pour le test : Identity (création compte, connexion)
 
 
 ## Création de l'API 
@@ -87,3 +94,29 @@ dotnet new classlib -n ECommerce.Identity -o Modules/Identity
 dotnet sln add Modules/Identity/ECommerce.Identity.csproj
 dotnet add ECommerce.Api/ECommerce.Api.csproj reference Modules/Identity/ECommerce.Identity.csproj
 dotnet build
+
+### Configuration de la base de données 
+
+docker run --name ecommerce-postgres-5433 -e POSTGRES_DB=ecommerce -e POSTGRES_USER=ecommerce -e POSTGRES_PASSWORD=test-local-uniquement -p 127.0.0.1:5433:5432 -v ecommerce-postgres-5433-data:/var/lib/postgresql/data -d postgres:17
+
+on vérifie le lancement avec : docker logs ecommerce-postgres-5433
+
+pour l'étape suivante, il faut avoir dotnet-ef installé : 
+- pour vérifier qu'il est installé : 
+dotnet ef --version
+- pour l'installer : 
+dotnet tool install --global dotnet-ef --version 10.0.0
+
+depuis Backend pour garder la chaine de connexion dans les secrets de developpement : 
+dotnet user-secrets init --project .\ECommerce.Api\ECommerce.Api.csproj
+dotnet user-secrets set "ConnectionStrings:Identity" "Host=127.0.0.1;Port=5432;Database=ecommerce;Username=ecommerce;Password=test-local-uniquement" --project .\ECommerce.Api\ECommerce.Api.csproj
+
+Créer table avec migration, depuis backend : 
+- générer une migration, depuis backend lancer : 
+dotnet ef migrations add InitialIdentity --project .\Modules\Identity\ECommerce.Identity.csproj --startup-project .\ECommerce.Api\ECommerce.Api.csproj --context IdentityDbContext --configuration Debug
+- appliquer la migration : 
+dotnet ef database update --project .\Modules\Identity\ECommerce.Identity.csproj --startup-project .\ECommerce.Api\ECommerce.Api.csproj --context IdentityDbContext --configuration Debug
+
+### Création des entités et règles métier
+
+
