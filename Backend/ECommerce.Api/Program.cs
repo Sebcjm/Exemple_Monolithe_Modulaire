@@ -1,4 +1,12 @@
+using ECommerce.Identity;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDbContext<IdentityDbContext>(options =>
+    options.UseNpgsql(
+        builder.Configuration.GetConnectionString("Identity")
+        ?? throw new InvalidOperationException("Connexion Identity non configurée.")));
 
 // Add services to the container.
 
